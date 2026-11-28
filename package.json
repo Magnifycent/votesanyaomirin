@@ -1,0 +1,22 @@
+{
+  "name": "omirin-campaign",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/next.mjs dev --webpack --hostname 127.0.0.1",
+    "build": "node scripts/next.mjs build --webpack",
+    "start": "node scripts/next.mjs start --hostname 127.0.0.1"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "@next/swc-wasm-nodejs": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.9.0"
+  }
+}
